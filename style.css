@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    margin: 60px;
+    background-color: #e0e6c3;
+}
+.Atividade-da-semana {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 5px;
+}
+
+.Atividade-da-semana li a {
+    display: block;
+    padding: 8px 12px;
+    border: 5px solid #1F51FF;
+    color: ffff00 ;
+    text-decoration: none;
+}
+
+.Atividade-da-semana li a:hover {
+    background-color: 1F51FF;
+    color: #e60404;
+}
+
